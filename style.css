@@ -1,0 +1,56 @@
+/* seletor global */
+* {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#cabecalho {
+    background-color: rgb(50, 97, 54);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#cabecalho > img{
+width: 40px;
+height: 40px;
+}
+
+#cabecalho > nav{
+display: flex;
+gap: 10px;
+}
+#cabecalho > nav > a{
+    color: rgb(7, 193, 22);
+    text-decoration: none;
+    font-size: 14px;
+   
+}
+
+
+#card > div {
+display: flex;
+flex-direction: column;
+align-items: normal;
+}
+#card > div > img {
+    width: 400px;
+    height: 400px;
+    
+}
+#card > div > h3{
+    color: darkslategrey;
+    text-decoration: underline;
+    font-size: 20px;
+
+}
+#card > h2{
+    color: rgb(6, 155, 53);
+    text-decoration: underline;
+font-size: 50px;
+
+
+}
+ #card > div > span{
+    color: rgb(0, 170, 60);
+ }

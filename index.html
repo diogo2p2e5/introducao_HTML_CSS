@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--tag habilita o site a ser aberto em diferentes dispositivos-->
+  <meta name="author" content="Diogo">
+  <meta name="description" content="Site para explicar o HTML como ao todo.">
+  <title>Introdução ao HTML</title>
+  <link rel="shortcut icon" href="./icone.jpg" type="image/x-icon">
+
+  <!-- arquivo externo -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!--interno
+  <style>
+  </style>  -->
+
+
+</head>
+
+<body>
+  <!-- linkando inline ou direto na linha -->
+  <h1>Tela principal sobre o naked snake/BIG BOSS </h1>
+  <!--H1 é o titulo principal, por boas praticas chamamos somente 1 vez-->
+
+
+  <header id="cabecalho">
+    <img id="logo" src="icone.jpg"
+      alt="personagem da série de jogos metalgear mais conhecido como naked snake ou BIG BOSS, tambem chefe da organização outer heaven">
+
+    <nav id="links">
+      <a href="https://www.youtube.com/watch?v=m2OR_JaXDaM">comedor de cobras</a>
+      <a href="index.html">inicial</a>
+      <a href="pdf.pdf" download>saiba mais</a>
+
+    </nav>
+
+  </header>
+
+  <main>
+    <!--Seção tipos de cobras-->
+    <section id="card">
+      <h2>tipos de cobra</h2>
+
+      <!--card produto-->
+      <div >
+        <img src="solid.jpg" alt="solid snake clone de BIG BOSS e principal protagonista de metalgear">
+        <h3>Solid Snake</h3>
+        <span>solid snake clone de BIG BOSS e principal protagonista de metalgear</span>
+      </div>
+
+    </section>
+
+    <section>
+      <h2>Suporte ao cliente</h2>
+      <!--tag form de formulario-->
+      <form>
+        <label for="campo-nomecompleto">Nome completo:</label>
+        <input type="text" placeholder="Digite seu Nome completo" id="campo-nomecompleto">
+
+        <br /> <!--quebra a linha-->
+
+        <label for="campo E-mail">E-mail:</label>
+        <input type="email" name=" " id="campo E-mail">
+
+        <br />
+
+        <label for="">Senha</label>
+        <input type="password" name="" id="">
+
+        <br />
+
+        <label for="">Upload:</label>
+        <input type="file" name="" id="">
+
+        <br />
+        <label for="escolha estado">Estado:</label>
+        <select name="" id="escolha estado">
+          <option value="" selected disabled>selecione uma opção</option>
+          <option value="RJ">RJ</option>
+          <option value="SP">SP</option>
+          <option value="MG">MG</option>
+          <option value="AM">AM</option>
+          <option value="BH">BH</option>
+          <option value="CE">CE</option>
+          <option value="RS">RS</option>
+        </select>
+
+
+        <br />
+
+        <input type="checkbox" name="" id="">
+        <label for="">Li e concordo com os termos.</label>
+
+        <br />
+
+        <label for="">Sexo:</label>
+
+        <br />
+
+        <label for="">Feminino</label>
+        <input type="radio" name="opcao-sexo" id="" value="Feminino">
+
+        <label for="">Masculino</label>
+        <input type="radio" name="opcao-sexo" id="" value="Masculino">
+
+        <br />
+
+        <label for="">Descrição: </label>
+        <textarea name="" id="" required></textarea>
+
+        <br />
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <aside>
+    <nav>
+      <a href="http://">explicação sobre metal gear solid</a>
+      <a href="https://">explicação sobre metal gear solid 2</a>
+      <a href="http://">explicação sobre metal gear solid Snake Eater</a>
+    </nav>
+  </aside>
+
+  <footer>
+
+    <ul>
+      <li>inicial</li>
+      <ul>
+        <li>sobre nós</li>
+        <li>Planos</li>
+        <li>Mais coisas sobre metalgear</li>
+      </ul>
+      <li>css</li>
+    </ul>
+
+    <ol>
+      <li>html</li>
+      <li>css</li>
+    </ol>
+
+    <p>Direitos reservados - 2025</p>
+
+  </footer>
+</body>
+
+</html>
