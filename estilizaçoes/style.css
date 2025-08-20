@@ -1,0 +1,137 @@
+/* seletor global */
+* {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box; /*inclui espaços (interno e externo) e bordas no tamanho do elemento*/
+}
+
+
+h1{
+    position: absolute;
+    opacity: 0;
+    z-index: -1;
+}
+
+
+
+
+#cabecalho {
+    background-color: rgb(50, 97, 54);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#cabecalho > img{
+width: 40px;
+height: 40px;
+}
+
+#cabecalho > nav{
+display: flex;
+gap: 10px;
+}
+#cabecalho > nav > a{
+    color: rgb(7, 193, 22);
+    text-decoration: none;
+    font-size: 14px;
+   
+}
+
+
+#card-produto > div {
+display: flex;
+flex-direction: column;
+align-items: normal;
+}
+#card-produto > div > img {
+    width: 400px;
+    height: 400px;
+    
+}
+#card-produto > div > h3{
+    color: darkslategrey;
+    text-decoration: underline;
+    font-size: 20px;
+
+}
+#card-produto > h2{
+    color: rgb(6, 155, 53);
+    text-decoration: underline;
+font-size: 50px;
+
+
+}
+ #card-produto > div > span{
+    color: rgb(0, 170, 60);
+ }
+
+
+ /* seção produtos */
+#container-flex-produtos{
+    /* background-color: #0000ff; */
+     display: flex; /*ativa o flexbox*/ 
+     align-items: center;
+     justify-content: center;
+     column-gap: 50px ; 
+     row-gap: 50px;
+     flex-wrap: wrap;
+}
+
+.card-produto{
+    /* background-color: #d2691e; */
+    width: 200px;
+    height: 380px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    border: 1px solid rgb(187, 186, 186);
+    border-radius: 5px;
+}
+
+.card-produto > img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: top;
+
+}
+
+#container-flex-suporte{
+/* background-color: deeppink; */
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+padding: 25px 0;
+
+}
+
+
+
+form{
+    background-color: crimson; 
+    width: 50%;
+    height: 1000px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.form-campos-input{
+    height: 35px;
+    border: 1px solid chartreuse;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.botao{
+    height: 35px;
+    width: 100;
+    border-radius: 5px;
+    background-color: aqua;
+}
